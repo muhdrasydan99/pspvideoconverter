@@ -1,0 +1,40 @@
+# -*- mode: python ; coding: utf-8 -*-
+
+
+a = Analysis(
+    ['main.py'],
+    pathex=[],
+    binaries=[('C:/Users/Adan/Videos/.FFMPEG_CONVERSION/.FFMPEG_CONVERSION/ffmpeg/bin/ffmpeg.exe', 'ffmpeg/bin'), ('C:/Users/Adan/Videos/.FFMPEG_CONVERSION/.FFMPEG_CONVERSION/ffmpeg/bin/ffprobe.exe', 'ffmpeg/bin')],
+    datas=[],
+    hiddenimports=[],
+    hookspath=[],
+    hooksconfig={},
+    runtime_hooks=[],
+    excludes=['tkinter', 'unittest'],
+    noarchive=False,
+    optimize=0,
+)
+pyz = PYZ(a.pure)
+
+exe = EXE(
+    pyz,
+    a.scripts,
+    a.binaries,
+    a.datas,
+    [],
+    name='PSPVideoConverter',
+    debug=False,
+    bootloader_ignore_signals=False,
+    strip=False,
+    upx=True,
+    upx_exclude=[],
+    runtime_tmpdir=None,
+    console=False,
+    disable_windowed_traceback=False,
+    argv_emulation=False,
+    target_arch=None,
+    codesign_identity=None,
+    entitlements_file=None,
+    version='assets/version.txt',
+    icon=['assets/psp.ico'],
+)
