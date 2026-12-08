@@ -6,6 +6,8 @@ pipeline. Drop videos in, pick your subtitle settings, and it produces PSP-ready
 
 Built with **PySide6** and your local **ffmpeg**.
 
+<img width="2560" height="1440" alt="psp_xmb_preview" src="https://github.com/user-attachments/assets/b30a26dc-5db8-44fe-9e0d-b53885229661" />
+
 ---
 
 ## Run it
